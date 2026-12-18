@@ -766,6 +766,13 @@ p.fr-sub,
   color: var(--white);
 }
 
+.footer-discount {
+  margin: 0.95rem 0 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--white);
+}
+
 .footer-bottom {
   border-top: 1px solid var(--border);
   padding-top: 1.25rem;
