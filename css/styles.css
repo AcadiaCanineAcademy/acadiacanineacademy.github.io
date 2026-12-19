@@ -2150,3 +2150,16 @@ a.ts-item.ts-google:focus-visible { outline: 2px solid var(--accent); outline-of
   .footer-dealer img { width: 44px; height: 44px; }
   .footer-bottom { padding-top: 0.85rem; }
 }
+
+/* Pricing overview table and mobile cards */
+.price-cards { display: none; }
+.price-card h3 { margin: 0 0 0.25rem; font-size: 1.05rem; }
+.price-card .price-card-format { margin: 0 0 0.6rem; color: var(--text-muted); font-size: 0.92rem; }
+.price-card dl { margin: 0; display: grid; gap: 0.3rem; }
+.price-card dl div { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--accent-border); padding-top: 0.3rem; }
+.price-card dt { color: var(--text-muted); }
+.price-card dd { margin: 0; font-weight: 700; text-align: right; }
+@media (max-width: 760px) {
+  .price-table-wrap { display: none; }
+  .price-cards { display: grid; gap: 1rem; }
+}
