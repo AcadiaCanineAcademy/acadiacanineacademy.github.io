@@ -2151,3 +2151,7 @@ a.ts-item.ts-google:focus-visible { outline: 2px solid var(--accent); outline-of
   .footer-bottom { padding-top: 0.85rem; }
 }
 
+
+/* Stack of note boxes beside a photo in .photo-inline */
+.note-stack { min-width: 0; }
+.note-stack .note-box + .note-box { margin-top: 1rem; }
