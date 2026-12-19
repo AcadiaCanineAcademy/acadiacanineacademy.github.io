@@ -1823,7 +1823,6 @@ h3, h4 { font-family: var(--font-display); font-weight: 800; letter-spacing: 0; 
 .hero .eyebrow { color: #9fc6e6; font-size: 1rem; }
 .hero h1 { font-size: clamp(3.5rem, 11vw, 5.75rem); line-height: 1.04; margin: 0 0 1.6rem; letter-spacing: -0.01em; }
 .hero h1 .l2 { color: var(--chrome-bright); }
-.hero-crest { width: 64px; height: auto; margin: 0 0 1.1rem; filter: drop-shadow(0 4px 12px rgba(0,0,0,.45)); }
 .hero .lead { font-size: 1.125rem; line-height: 1.5; color: #c9d4e2; max-width: 40rem; }
 .hero-actions-top { margin-bottom: 1.4rem; }
 .hero .btn { border-radius: 8px; padding: 0.85rem 1.6rem; font-size: 1.05rem; }
@@ -1877,7 +1876,6 @@ h3, h4 { font-family: var(--font-display); font-weight: 800; letter-spacing: 0; 
 .tl-sec::after {content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(201,206,214,.35);}
 .tl-inner {width: min(1200px, 100% - 2rem); margin: 0 auto;}
 .tl-head {text-align: center; margin-bottom: 46px;}
-.tl-head img {width: 58px; display: block; margin: 0 auto 14px;}
 .tl-eyebrow {font-family: var(--body); font-weight: 700; font-size: 15px; letter-spacing: .22em; text-transform: uppercase; color: #9fc6e6; margin: 0 0 8px;}
 h2 {font-family: var(--display); font-weight: 800; font-size: 58px; line-height: 1.12; margin: 0 0 14px; color: #fff; letter-spacing: -.005em;}
 .tl-intro {margin: 0; font-size: 19px; color: #c9d4e2;}
@@ -1916,7 +1914,6 @@ h3 {font-family: var(--display); font-weight: 800; font-size: 30px; line-height:
   .tl-sec {padding: 44px 0 40px;}
   .tl-inner {width: auto; padding: 0 20px;}
   .tl-head {margin-bottom: 30px;}
-  .tl-head img {width: 48px;}
   .tl-eyebrow {font-size: 15px;}
   h2 {font-size: 38px;}
   .tl-intro {font-size: 16px;}
@@ -2125,4 +2122,34 @@ section[style*="padding-bottom:0"] + .leash-divider, section[style*="padding-bot
   .home-book:hover img {
     transform: none;
   }
+}
+
+/* Homepage polish, Dec 19 2026: Google review link in the trust bar */
+a.ts-item.ts-google { color: inherit; text-decoration: none; cursor: pointer; }
+a.ts-item.ts-google:hover .ts-h { color: var(--chrome-bright); }
+.ts-review-link { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(201,206,214,.6); }
+a.ts-item.ts-google:hover .ts-review-link, a.ts-item.ts-google:focus-visible .ts-review-link { color: #fff; text-decoration-color: #fff; }
+a.ts-item.ts-google:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+/* Tighter footer and two-column Explore list, all pages */
+.site-footer { padding: 2rem 0 1.1rem; margin-top: 1.5rem; }
+.footer-grid { grid-template-columns: 1.5fr 1fr 1.1fr; gap: 1.25rem 2.5rem; margin-bottom: 1.1rem; }
+.footer-col h3 { margin-bottom: 0.6rem; }
+.footer-col li { margin-bottom: 0.3rem; }
+.footer-grid > .footer-col:nth-child(2) ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.25rem;
+  row-gap: 0.3rem;
+}
+.footer-grid > .footer-col:nth-child(2) li { margin-bottom: 0; }
+.footer-col .social-links { margin-top: 0.6rem; }
+.footer-discount { margin-top: 0.7rem; }
+.footer-dealer { margin: 0 0 0.9rem; }
+.footer-dealer img { width: 44px; height: 44px; }
+.footer-bottom { padding-top: 0.85rem; }
+@media (max-width: 860px) {
+  .site-footer { padding: 1.75rem 0 1rem; }
+  .footer-grid { grid-template-columns: 1fr; gap: 1.4rem; margin-bottom: 1.1rem; }
+  .footer-grid > .footer-col:nth-child(2) ul { max-width: 22rem; column-gap: 1.5rem; row-gap: 0.45rem; }
 }
