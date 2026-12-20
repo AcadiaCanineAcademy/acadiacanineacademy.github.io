@@ -52,8 +52,11 @@
       var ok = state.cat === "all" || el.getAttribute("data-cat") === state.cat;
       if (ok && term) ok = el.textContent.toLowerCase().indexOf(term) > -1;
       if (ok && (min !== null || max !== null)) {
-        var p = price(el);
-        ok = p !== null && (min === null || p >= min) && (max === null || p <= max);
+        var list = el.getAttribute("data-prices");
+        var ps = list ? list.split(",").map(parseFloat) : [price(el)];
+        ok = ps.some(function (p) {
+          return p !== null && !isNaN(p) && (min === null || p >= min) && (max === null || p <= max);
+        });
       }
       el.hidden = !ok;
       if (ok) shown++;
@@ -103,4 +106,45 @@
   readUrl();
   if (state.min || state.max) { if (filters) filters.open = true; }
   render();
+})();
+
+/* Variant dropdowns on consolidated product cards (same product, different size, formula or bag size). */
+(function () {
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".shop-item-variants"));
+  cards.forEach(function (card) {
+    var select = card.querySelector(".shop-variant-select");
+    var holder = card.querySelector(".shop-variant-data");
+    if (!select || !holder) return;
+    var variants;
+    try { variants = JSON.parse(holder.getAttribute("data-variants")); } catch (e) { return; }
+    var img = card.querySelector(".product-img img");
+    var source = card.querySelector(".product-img source");
+    var model = card.querySelector(".product-model");
+    var desc = card.querySelector(".product-desc");
+    var priceEl = card.querySelector(".product-price");
+    var avail = card.querySelector(".shop-variant-avail");
+
+    function apply() {
+      var v = variants[parseInt(select.value, 10) || 0];
+      if (!v) return;
+      if (img && v.img) {
+        if (img.getAttribute("src") !== v.img) img.setAttribute("src", v.img);
+        img.setAttribute("alt", v.alt || "");
+      }
+      if (source && v.webp) source.setAttribute("srcset", v.webp);
+      if (model && v.model != null) model.innerHTML = v.model;
+      if (desc && v.desc != null) desc.innerHTML = v.desc;
+      if (priceEl) {
+        if (v.priceHtml != null) { priceEl.innerHTML = v.priceHtml; priceEl.hidden = false; }
+        else { priceEl.hidden = true; }
+      }
+      if (avail && v.avail != null) avail.textContent = v.avail;
+      if (v.price != null) card.setAttribute("data-price", String(v.price));
+      card.setAttribute("data-variant", v.label || "");
+    }
+
+    select.addEventListener("change", apply);
+    /* Browsers restore the chosen option on reload or back navigation. */
+    if (select.selectedIndex > 0) apply();
+  });
 })();

@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700;800;900&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261219f">
+  <link rel="stylesheet" href="css/styles.css?v=20261219g">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -698,16 +698,16 @@
           <aside class="shop-sidebar" aria-label="Shop filters" hidden data-js-only>
             <h3 class="shop-side-title" id="cat-heading">Categories</h3>
             <ul class="shop-cats" role="list" aria-labelledby="cat-heading">
-              <li><button type="button" class="shop-cat" data-cat="all" aria-pressed="true">All items <span class="shop-cat-count">45</span></button></li>
+              <li><button type="button" class="shop-cat" data-cat="all" aria-pressed="true">All items <span class="shop-cat-count">30</span></button></li>
               <li><button type="button" class="shop-cat" data-cat="ecollars" aria-pressed="false">E-Collars <span class="shop-cat-count">6</span></button></li>
               <li><button type="button" class="shop-cat" data-cat="straps" aria-pressed="false">Collar Straps <span class="shop-cat-count">3</span></button></li>
               <li><button type="button" class="shop-cat" data-cat="accessories" aria-pressed="false">Accessories <span class="shop-cat-count">4</span></button></li>
               <li><button type="button" class="shop-cat" data-cat="books" aria-pressed="false">Books <span class="shop-cat-count">6</span></button></li>
-              <li><button type="button" class="shop-cat" data-cat="toys" aria-pressed="false">Toys &amp; Chews <span class="shop-cat-count">10</span></button></li>
-              <li><button type="button" class="shop-cat" data-cat="bowls" aria-pressed="false">Bowls <span class="shop-cat-count">3</span></button></li>
-              <li><button type="button" class="shop-cat" data-cat="food" aria-pressed="false">Food <span class="shop-cat-count">8</span></button></li>
+              <li><button type="button" class="shop-cat" data-cat="toys" aria-pressed="false">Toys &amp; Chews <span class="shop-cat-count">5</span></button></li>
+              <li><button type="button" class="shop-cat" data-cat="bowls" aria-pressed="false">Bowls <span class="shop-cat-count">1</span></button></li>
+              <li><button type="button" class="shop-cat" data-cat="food" aria-pressed="false">Food <span class="shop-cat-count">1</span></button></li>
               <li><button type="button" class="shop-cat" data-cat="treats" aria-pressed="false">Treats <span class="shop-cat-count">2</span></button></li>
-              <li><button type="button" class="shop-cat" data-cat="leashes" aria-pressed="false">Leashes <span class="shop-cat-count">3</span></button></li>
+              <li><button type="button" class="shop-cat" data-cat="leashes" aria-pressed="false">Leashes <span class="shop-cat-count">2</span></button></li>
             </ul>
             <details class="shop-filters" open>
               <summary>Price range</summary>
@@ -740,7 +740,7 @@
               <picture><source srcset="assets/books/e-collar-introduction.webp?v=3" type="image/webp"><img src="assets/books/e-collar-introduction.jpg?v=3" alt="Cover of E-Collar Introduction" width="48" height="72" loading="lazy" decoding="async"></picture>
               <span><strong>Free guide: E-Collar Introduction</strong><br>Thinking about an e-collar? Start with our free guide to introducing it the right way.</span>
             </a>
-            <p class="shop-count" id="shop-count" aria-live="polite">Showing 45 items</p>
+            <p class="shop-count" id="shop-count" aria-live="polite">Showing 30 items</p>
             <div class="product-grid shop-grid" id="shop-grid">
           <article class="product-card shop-item" data-cat="ecollars" data-featured="0" data-name="et-300 one dog mini educator" data-price="309">
             <div class="product-img"><picture><source srcset="assets/ect/et-300.webp" type="image/webp"><img src="assets/ect/et-300.jpg" alt="E-Collar Technologies ET-300 One Dog Mini Educator" width="600" height="600" loading="lazy" decoding="async"></picture></div>
@@ -932,37 +932,39 @@
             <p class="product-desc">A soft, flexible flying disc made from KONG Extreme rubber. Easy on teeth and gums. For fetch, not chewing.</p>
             <p class="product-price">$26.39 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
           </article>
-          <article class="product-card shop-item" data-cat="toys" data-featured="23" data-name="kong extreme goodie bone xl" data-price="33.99">
+          <article class="product-card shop-item shop-item-variants" data-cat="toys" data-featured="23" data-name="kong extreme goodie bone" data-price="33.99" data-prices="27.99,33.99">
             <div class="product-img"><picture><source srcset="assets/gear/kong-extreme-goodie-bone.webp" type="image/webp"><img src="assets/gear/kong-extreme-goodie-bone.png" alt="KONG Extreme Goodie Bone XL" width="600" height="600" loading="lazy" decoding="async"></picture></div>
             <p class="product-cat">Toys &amp; Chews</p>
-            <h3>KONG Extreme Goodie Bone XL</h3>
+            <h3>KONG Extreme Goodie Bone</h3>
+            <div class="shop-variant">
+              <label for="variant-kong-extreme-goodie-bone">Choose size</label>
+              <select id="variant-kong-extreme-goodie-bone" class="shop-variant-select">
+                <option value="0" selected>XL</option>
+                <option value="1">Large</option>
+              </select>
+            </div>
             <p class="product-model">Size X-Large</p>
             <p class="product-desc">Black Extreme rubber bone with Goodie Grippers at each end for stuffing treats. Built for power chewers.</p>
-            <p class="product-price">$33.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
+            <p class="product-price">$33.99 CAD</p>
+            <p class="product-ship-note"><strong>Availability:</strong> <span class="shop-variant-avail">Out of stock</span></p>
+            <div class="shop-variant-data" hidden data-variants="[{&quot;img&quot;:&quot;assets/gear/kong-extreme-goodie-bone.png&quot;,&quot;webp&quot;:&quot;assets/gear/kong-extreme-goodie-bone.webp&quot;,&quot;alt&quot;:&quot;KONG Extreme Goodie Bone XL&quot;,&quot;model&quot;:&quot;Size X-Large&quot;,&quot;desc&quot;:&quot;Black Extreme rubber bone with Goodie Grippers at each end for stuffing treats. Built for power chewers.&quot;,&quot;priceHtml&quot;:&quot;$33.99 CAD&quot;,&quot;price&quot;:33.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[],&quot;label&quot;:&quot;XL&quot;},{&quot;img&quot;:&quot;assets/gear/kong-extreme-goodie-bone.png&quot;,&quot;webp&quot;:&quot;assets/gear/kong-extreme-goodie-bone.webp&quot;,&quot;alt&quot;:&quot;KONG Extreme Goodie Bone Large&quot;,&quot;model&quot;:&quot;Size Large&quot;,&quot;desc&quot;:&quot;Black Extreme rubber bone with Goodie Grippers at each end for stuffing treats. For dogs 13 to 30 kg (29 to 66 lb).&quot;,&quot;priceHtml&quot;:&quot;$27.99 CAD&quot;,&quot;price&quot;:27.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[],&quot;label&quot;:&quot;Large&quot;}]"></div>
           </article>
-          <article class="product-card shop-item" data-cat="toys" data-featured="24" data-name="kong extreme goodie bone large" data-price="27.99">
-            <div class="product-img"><picture><source srcset="assets/gear/kong-extreme-goodie-bone.webp" type="image/webp"><img src="assets/gear/kong-extreme-goodie-bone.png" alt="KONG Extreme Goodie Bone Large" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Toys &amp; Chews</p>
-            <h3>KONG Extreme Goodie Bone Large</h3>
-            <p class="product-model">Size Large</p>
-            <p class="product-desc">Black Extreme rubber bone with Goodie Grippers at each end for stuffing treats. For dogs 13 to 30 kg (29 to 66 lb).</p>
-            <p class="product-price">$27.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
-          </article>
-          <article class="product-card shop-item" data-cat="toys" data-featured="25" data-name="chuckit! breathe right ball large" data-price="21.49">
+          <article class="product-card shop-item shop-item-variants" data-cat="toys" data-featured="25" data-name="chuckit! breathe right ball" data-price="21.49" data-prices="14.99,21.49">
             <div class="product-img"><picture><source srcset="assets/gear/chuckit-breathe-right.webp" type="image/webp"><img src="assets/gear/chuckit-breathe-right.png" alt="Chuckit! Breathe Right Ball Large" width="600" height="600" loading="lazy" decoding="async"></picture></div>
             <p class="product-cat">Toys &amp; Chews</p>
-            <h3>Chuckit! Breathe Right Ball Large</h3>
+            <h3>Chuckit! Breathe Right Ball</h3>
+            <div class="shop-variant">
+              <label for="variant-chuckit-breathe-right-ball">Choose size</label>
+              <select id="variant-chuckit-breathe-right-ball" class="shop-variant-select">
+                <option value="0" selected>Large</option>
+                <option value="1">Medium</option>
+              </select>
+            </div>
             <p class="product-model">Size Large, 3 in</p>
             <p class="product-desc">Open, airy design so dogs breathe easier while they fetch. Bounces and floats. Fits large Chuckit! launchers.</p>
-            <p class="product-price">$21.49 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
-          </article>
-          <article class="product-card shop-item" data-cat="toys" data-featured="26" data-name="chuckit! breathe right ball medium" data-price="14.99">
-            <div class="product-img"><picture><source srcset="assets/gear/chuckit-breathe-right.webp" type="image/webp"><img src="assets/gear/chuckit-breathe-right.png" alt="Chuckit! Breathe Right Ball Medium" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Toys &amp; Chews</p>
-            <h3>Chuckit! Breathe Right Ball Medium</h3>
-            <p class="product-model">Size Medium, 2.5 in</p>
-            <p class="product-desc">Open, airy design so dogs breathe easier while they fetch. Bounces and floats. Fits medium Chuckit! launchers.</p>
-            <p class="product-price">$14.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
+            <p class="product-price">$21.49 CAD</p>
+            <p class="product-ship-note"><strong>Availability:</strong> <span class="shop-variant-avail">Out of stock</span></p>
+            <div class="shop-variant-data" hidden data-variants="[{&quot;img&quot;:&quot;assets/gear/chuckit-breathe-right.png&quot;,&quot;webp&quot;:&quot;assets/gear/chuckit-breathe-right.webp&quot;,&quot;alt&quot;:&quot;Chuckit! Breathe Right Ball Large&quot;,&quot;model&quot;:&quot;Size Large, 3 in&quot;,&quot;desc&quot;:&quot;Open, airy design so dogs breathe easier while they fetch. Bounces and floats. Fits large Chuckit! launchers.&quot;,&quot;priceHtml&quot;:&quot;$21.49 CAD&quot;,&quot;price&quot;:21.49,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[],&quot;label&quot;:&quot;Large&quot;},{&quot;img&quot;:&quot;assets/gear/chuckit-breathe-right.png&quot;,&quot;webp&quot;:&quot;assets/gear/chuckit-breathe-right.webp&quot;,&quot;alt&quot;:&quot;Chuckit! Breathe Right Ball Medium&quot;,&quot;model&quot;:&quot;Size Medium, 2.5 in&quot;,&quot;desc&quot;:&quot;Open, airy design so dogs breathe easier while they fetch. Bounces and floats. Fits medium Chuckit! launchers.&quot;,&quot;priceHtml&quot;:&quot;$14.99 CAD&quot;,&quot;price&quot;:14.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[],&quot;label&quot;:&quot;Medium&quot;}]"></div>
           </article>
           <article class="product-card shop-item" data-cat="toys" data-featured="29" data-name="kong extreme ball with rope large" data-price="29.97">
             <div class="product-img"><picture><source srcset="assets/gear/kong-extreme-ball-rope.webp" type="image/webp"><img src="assets/gear/kong-extreme-ball-rope.png" alt="KONG Extreme Ball with Rope Large" width="600" height="600" loading="lazy" decoding="async"></picture></div>
@@ -972,125 +974,70 @@
             <p class="product-desc">Extreme rubber ball on a sturdy rope for tossing, fetch and tug.</p>
             <p class="product-price">$29.97 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
           </article>
-          <article class="product-card shop-item" data-cat="toys" data-featured="30" data-name="knotted bone 5&quot;-6&quot;" data-price="2.99">
+          <article class="product-card shop-item shop-item-variants" data-cat="toys" data-featured="30" data-name="knotted bone" data-price="2.99" data-prices="2.99,5.49,7.99,8.99">
             <div class="product-img"><picture><source srcset="assets/gear/knotted-bone.webp" type="image/webp"><img src="assets/gear/knotted-bone.png" alt="Rawhide knotted bone" width="600" height="600" loading="lazy" decoding="async"></picture></div>
             <p class="product-cat">Toys &amp; Chews</p>
-            <h3>Knotted Bone 5&quot;-6&quot;</h3>
+            <h3>Knotted Bone</h3>
+            <div class="shop-variant">
+              <label for="variant-knotted-bone">Choose size</label>
+              <select id="variant-knotted-bone" class="shop-variant-select">
+                <option value="0" selected>5"-6"</option>
+                <option value="1">7"-8"</option>
+                <option value="2">9"-10"</option>
+                <option value="3">10"-11"</option>
+              </select>
+            </div>
             <p class="product-model">Pet Science 65005-8</p>
             <p class="product-desc">Natural rawhide knotted bone chew. Always supervise your dog while chewing.</p>
-            <p class="product-price">$2.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
+            <p class="product-price">$2.99 CAD</p>
+            <p class="product-ship-note"><strong>Availability:</strong> <span class="shop-variant-avail">Out of stock</span></p>
+            <div class="shop-variant-data" hidden data-variants="[{&quot;img&quot;:&quot;assets/gear/knotted-bone.png&quot;,&quot;webp&quot;:&quot;assets/gear/knotted-bone.webp&quot;,&quot;alt&quot;:&quot;Rawhide knotted bone&quot;,&quot;model&quot;:&quot;Pet Science 65005-8&quot;,&quot;desc&quot;:&quot;Natural rawhide knotted bone chew. Always supervise your dog while chewing.&quot;,&quot;priceHtml&quot;:&quot;$2.99 CAD&quot;,&quot;price&quot;:2.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[],&quot;label&quot;:&quot;5\&quot;-6\&quot;&quot;},{&quot;img&quot;:&quot;assets/gear/knotted-bone.png&quot;,&quot;webp&quot;:&quot;assets/gear/knotted-bone.webp&quot;,&quot;alt&quot;:&quot;Rawhide knotted bone&quot;,&quot;model&quot;:&quot;Pet Science 65007-2&quot;,&quot;desc&quot;:&quot;Natural rawhide knotted bone chew. Always supervise your dog while chewing.&quot;,&quot;priceHtml&quot;:&quot;$5.49 CAD&quot;,&quot;price&quot;:5.49,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[],&quot;label&quot;:&quot;7\&quot;-8\&quot;&quot;},{&quot;img&quot;:&quot;assets/gear/knotted-bone.png&quot;,&quot;webp&quot;:&quot;assets/gear/knotted-bone.webp&quot;,&quot;alt&quot;:&quot;Rawhide knotted bone&quot;,&quot;model&quot;:&quot;Pet Science 65009-6&quot;,&quot;desc&quot;:&quot;Natural rawhide knotted bone chew. Always supervise your dog while chewing.&quot;,&quot;priceHtml&quot;:&quot;$7.99 CAD&quot;,&quot;price&quot;:7.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[],&quot;label&quot;:&quot;9\&quot;-10\&quot;&quot;},{&quot;img&quot;:&quot;assets/gear/knotted-bone.png&quot;,&quot;webp&quot;:&quot;assets/gear/knotted-bone.webp&quot;,&quot;alt&quot;:&quot;Rawhide knotted bone&quot;,&quot;model&quot;:&quot;Pet Science 65010-2&quot;,&quot;desc&quot;:&quot;Natural rawhide knotted bone chew. Always supervise your dog while chewing.&quot;,&quot;priceHtml&quot;:&quot;$8.99 CAD&quot;,&quot;price&quot;:8.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[],&quot;label&quot;:&quot;10\&quot;-11\&quot;&quot;}]"></div>
           </article>
-          <article class="product-card shop-item" data-cat="toys" data-featured="31" data-name="knotted bone 7&quot;-8&quot;" data-price="5.49">
-            <div class="product-img"><picture><source srcset="assets/gear/knotted-bone.webp" type="image/webp"><img src="assets/gear/knotted-bone.png" alt="Rawhide knotted bone" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Toys &amp; Chews</p>
-            <h3>Knotted Bone 7&quot;-8&quot;</h3>
-            <p class="product-model">Pet Science 65007-2</p>
-            <p class="product-desc">Natural rawhide knotted bone chew. Always supervise your dog while chewing.</p>
-            <p class="product-price">$5.49 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
-          </article>
-          <article class="product-card shop-item" data-cat="toys" data-featured="32" data-name="knotted bone 9&quot;-10&quot;" data-price="7.99">
-            <div class="product-img"><picture><source srcset="assets/gear/knotted-bone.webp" type="image/webp"><img src="assets/gear/knotted-bone.png" alt="Rawhide knotted bone" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Toys &amp; Chews</p>
-            <h3>Knotted Bone 9&quot;-10&quot;</h3>
-            <p class="product-model">Pet Science 65009-6</p>
-            <p class="product-desc">Natural rawhide knotted bone chew. Always supervise your dog while chewing.</p>
-            <p class="product-price">$7.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
-          </article>
-          <article class="product-card shop-item" data-cat="toys" data-featured="33" data-name="knotted bone 10&quot;-11&quot;" data-price="8.99">
-            <div class="product-img"><picture><source srcset="assets/gear/knotted-bone.webp" type="image/webp"><img src="assets/gear/knotted-bone.png" alt="Rawhide knotted bone" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Toys &amp; Chews</p>
-            <h3>Knotted Bone 10&quot;-11&quot;</h3>
-            <p class="product-model">Pet Science 65010-2</p>
-            <p class="product-desc">Natural rawhide knotted bone chew. Always supervise your dog while chewing.</p>
-            <p class="product-price">$8.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
-          </article>
-          <article class="product-card shop-item" data-cat="bowls" data-featured="34" data-name="vanness stainless steel non-skid dish large" data-price="24.99">
+          <article class="product-card shop-item shop-item-variants" data-cat="bowls" data-featured="34" data-name="vanness stainless steel non-skid dish" data-price="24.99" data-prices="8.99,13.99,24.99">
             <div class="product-img"><picture><source srcset="assets/gear/vanness-non-skid.webp" type="image/webp"><img src="assets/gear/vanness-non-skid.png" alt="Vanness Stainless Steel Non-Skid Dish Large" width="600" height="600" loading="lazy" decoding="async"></picture></div>
             <p class="product-cat">Bowls</p>
-            <h3>Vanness Stainless Steel Non-Skid Dish Large</h3>
+            <h3>Vanness Stainless Steel Non-Skid Dish</h3>
+            <div class="shop-variant">
+              <label for="variant-vanness-stainless-steel-non-skid-dish">Choose size</label>
+              <select id="variant-vanness-stainless-steel-non-skid-dish" class="shop-variant-select">
+                <option value="0" selected>Large, 96 oz</option>
+                <option value="1">Medium, 48 oz</option>
+                <option value="2">Small, 24 oz</option>
+              </select>
+            </div>
             <p class="product-model">96 oz, Pet Science 66-SS4</p>
             <p class="product-desc">High polish stainless steel dish with a full natural rubber bottom that keeps it from sliding.</p>
-            <p class="product-price">$24.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
+            <p class="product-price">$24.99 CAD</p>
+            <p class="product-ship-note"><strong>Availability:</strong> <span class="shop-variant-avail">Out of stock</span></p>
+            <div class="shop-variant-data" hidden data-variants="[{&quot;img&quot;:&quot;assets/gear/vanness-non-skid.png&quot;,&quot;webp&quot;:&quot;assets/gear/vanness-non-skid.webp&quot;,&quot;alt&quot;:&quot;Vanness Stainless Steel Non-Skid Dish Large&quot;,&quot;model&quot;:&quot;96 oz, Pet Science 66-SS4&quot;,&quot;desc&quot;:&quot;High polish stainless steel dish with a full natural rubber bottom that keeps it from sliding.&quot;,&quot;priceHtml&quot;:&quot;$24.99 CAD&quot;,&quot;price&quot;:24.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[],&quot;label&quot;:&quot;Large&quot;},{&quot;img&quot;:&quot;assets/gear/vanness-non-skid.png&quot;,&quot;webp&quot;:&quot;assets/gear/vanness-non-skid.webp&quot;,&quot;alt&quot;:&quot;Vanness Stainless Steel Non-Skid Dish Medium&quot;,&quot;model&quot;:&quot;48 oz, Pet Science 66-SS3&quot;,&quot;desc&quot;:&quot;High polish stainless steel dish with a full natural rubber bottom that keeps it from sliding.&quot;,&quot;priceHtml&quot;:&quot;$13.99 CAD&quot;,&quot;price&quot;:13.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[],&quot;label&quot;:&quot;Medium&quot;},{&quot;img&quot;:&quot;assets/gear/vanness-non-skid.png&quot;,&quot;webp&quot;:&quot;assets/gear/vanness-non-skid.webp&quot;,&quot;alt&quot;:&quot;Vanness Stainless Steel Non-Skid Dish Small&quot;,&quot;model&quot;:&quot;24 oz, Pet Science 66-SS2&quot;,&quot;desc&quot;:&quot;High polish stainless steel dish with a full natural rubber bottom that keeps it from sliding.&quot;,&quot;priceHtml&quot;:&quot;$8.99 CAD&quot;,&quot;price&quot;:8.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[],&quot;label&quot;:&quot;Small&quot;}]"></div>
           </article>
-          <article class="product-card shop-item" data-cat="bowls" data-featured="35" data-name="vanness stainless steel non-skid dish medium" data-price="13.99">
-            <div class="product-img"><picture><source srcset="assets/gear/vanness-non-skid.webp" type="image/webp"><img src="assets/gear/vanness-non-skid.png" alt="Vanness Stainless Steel Non-Skid Dish Medium" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Bowls</p>
-            <h3>Vanness Stainless Steel Non-Skid Dish Medium</h3>
-            <p class="product-model">48 oz, Pet Science 66-SS3</p>
-            <p class="product-desc">High polish stainless steel dish with a full natural rubber bottom that keeps it from sliding.</p>
-            <p class="product-price">$13.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
-          </article>
-          <article class="product-card shop-item" data-cat="bowls" data-featured="36" data-name="vanness stainless steel non-skid dish small" data-price="8.99">
-            <div class="product-img"><picture><source srcset="assets/gear/vanness-non-skid.webp" type="image/webp"><img src="assets/gear/vanness-non-skid.png" alt="Vanness Stainless Steel Non-Skid Dish Small" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Bowls</p>
-            <h3>Vanness Stainless Steel Non-Skid Dish Small</h3>
-            <p class="product-model">24 oz, Pet Science 66-SS2</p>
-            <p class="product-desc">High polish stainless steel dish with a full natural rubber bottom that keeps it from sliding.</p>
-            <p class="product-price">$8.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
-          </article>
-          <article class="product-card shop-item" data-cat="food" data-featured="38" data-name="royal canin medium puppy" data-price="87.99">
+          <article class="product-card shop-item shop-item-variants" data-cat="food" data-featured="38" data-name="royal canin" data-price="87.99" data-prices="31.99,36.99,40.99,84.99,87.99,124.99,127.99">
             <div class="product-img"><picture><source srcset="assets/food/rc-medium-puppy.webp" type="image/webp"><img src="assets/food/rc-medium-puppy.png" alt="Royal Canin Medium Puppy dry dog food bag" width="600" height="600" loading="lazy" decoding="async"></picture></div>
             <p class="product-cat">Food</p>
-            <h3>Royal Canin Medium Puppy</h3>
+            <h3>Royal Canin</h3>
+            <div class="shop-variant">
+              <label for="variant-royal-canin">Formula and bag size</label>
+              <select id="variant-royal-canin" class="shop-variant-select">
+                <option value="0" selected>Medium Puppy, 7.7 kg (17 lb)</option>
+                <option value="1">Medium Puppy, 13.6 kg (30 lb)</option>
+                <option value="2">Medium Adult, 7.7 kg (17 lb)</option>
+                <option value="3">Medium Adult, 13.6 kg (30 lb)</option>
+                <option value="4">Large Puppy, 7.7 kg (17 lb)</option>
+                <option value="5">Large Puppy, 13.6 kg (30 lb)</option>
+                <option value="6">Large Adult, 7.7 kg (17 lb)</option>
+                <option value="7">Large Adult, 13.6 kg (30 lb)</option>
+                <option value="8">X-Small Puppy, 1.4 kg (3 lb)</option>
+                <option value="9">X-Small Adult, 1.1 kg (2.5 lb)</option>
+                <option value="10">Small Puppy, 1.8 kg (4 lb)</option>
+                <option value="11">Small Adult, 2 kg (4.4 lb)</option>
+              </select>
+            </div>
             <p class="product-model">Size Health Nutrition, dry</p>
             <p class="product-desc">For medium breed puppies up to 12 months old, with an adult weight of 22 to 55 lb (10 to 25 kg).</p>
-            <p class="product-price">7.7 kg (17 lb) $87.99 CAD<br>13.6 kg (30 lb) $127.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p><p class="product-ship-note">In-store pickup in Meteghan</p>
-          </article>
-          <article class="product-card shop-item" data-cat="food" data-featured="39" data-name="royal canin medium adult" data-price="84.99">
-            <div class="product-img"><picture><source srcset="assets/food/rc-medium-adult.webp" type="image/webp"><img src="assets/food/rc-medium-adult.png" alt="Royal Canin Medium Adult dry dog food bag" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Food</p>
-            <h3>Royal Canin Medium Adult</h3>
-            <p class="product-model">Size Health Nutrition, dry</p>
-            <p class="product-desc">For medium breed dogs from 12 months to 7 years, 22 to 55 lb (10 to 25 kg). An antioxidant complex and prebiotics help support natural defences.</p>
-            <p class="product-price">7.7 kg (17 lb) $84.99 CAD<br>13.6 kg (30 lb) $124.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p><p class="product-ship-note">In-store pickup in Meteghan</p>
-          </article>
-          <article class="product-card shop-item" data-cat="food" data-featured="40" data-name="royal canin large puppy" data-price="87.99">
-            <div class="product-img"><picture><source srcset="assets/food/rc-large-puppy.webp" type="image/webp"><img src="assets/food/rc-large-puppy.png" alt="Royal Canin Large Puppy dry dog food bag" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Food</p>
-            <h3>Royal Canin Large Puppy</h3>
-            <p class="product-model">Size Health Nutrition, dry</p>
-            <p class="product-desc">For large breed puppies up to 15 months old, with an adult weight of 56 to 100 lb (25 to 45 kg).</p>
-            <p class="product-price">7.7 kg (17 lb) $87.99 CAD<br>13.6 kg (30 lb) $127.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p><p class="product-ship-note">In-store pickup in Meteghan</p>
-          </article>
-          <article class="product-card shop-item" data-cat="food" data-featured="41" data-name="royal canin large adult" data-price="84.99">
-            <div class="product-img"><picture><source srcset="assets/food/rc-large-adult.webp" type="image/webp"><img src="assets/food/rc-large-adult.png" alt="Royal Canin Large Adult dry dog food bag" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Food</p>
-            <h3>Royal Canin Large Adult</h3>
-            <p class="product-model">Size Health Nutrition, dry</p>
-            <p class="product-desc">For large breed dogs over 15 months old, 56 to 100 lb (25 to 45 kg).</p>
-            <p class="product-price">7.7 kg (17 lb) $84.99 CAD<br>13.6 kg (30 lb) $124.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p><p class="product-ship-note">In-store pickup in Meteghan</p>
-          </article>
-          <article class="product-card shop-item" data-cat="food" data-featured="42" data-name="royal canin x-small puppy" data-price="31.99">
-            <div class="product-img"><picture><source srcset="assets/food/rc-x-small-puppy.webp" type="image/webp"><img src="assets/food/rc-x-small-puppy.png" alt="Royal Canin X-Small Puppy dry dog food bag" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Food</p>
-            <h3>Royal Canin X-Small Puppy</h3>
-            <p class="product-model">Size Health Nutrition, dry</p>
-            <p class="product-desc">For very small breed puppies up to 10 months old, with an adult weight up to 8 lb (3.6 kg).</p>
-            <p class="product-price">1.4 kg (3 lb) $31.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p><p class="product-ship-note">In-store pickup in Meteghan</p>
-          </article>
-          <article class="product-card shop-item" data-cat="food" data-featured="43" data-name="royal canin x-small adult" data-price="31.99">
-            <div class="product-img"><picture><source srcset="assets/food/rc-x-small-adult.webp" type="image/webp"><img src="assets/food/rc-x-small-adult.png" alt="Royal Canin X-Small Adult dry dog food bag" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Food</p>
-            <h3>Royal Canin X-Small Adult</h3>
-            <p class="product-model">Size Health Nutrition, dry</p>
-            <p class="product-desc">For adult very small breed dogs over 10 months old, up to 8 lb (3.6 kg).</p>
-            <p class="product-price">1.1 kg (2.5 lb) $31.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p><p class="product-ship-note">In-store pickup in Meteghan</p>
-          </article>
-          <article class="product-card shop-item" data-cat="food" data-featured="44" data-name="royal canin small puppy" data-price="36.99">
-            <div class="product-img"><picture><source srcset="assets/food/rc-small-puppy.webp" type="image/webp"><img src="assets/food/rc-small-puppy.png" alt="Royal Canin Small Puppy dry dog food bag" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Food</p>
-            <h3>Royal Canin Small Puppy</h3>
-            <p class="product-model">Size Health Nutrition, dry</p>
-            <p class="product-desc">For small breed puppies up to 10 months old, with an adult weight of 9 to 22 lb (4 to 10 kg).</p>
-            <p class="product-price">1.8 kg (4 lb) $36.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p><p class="product-ship-note">In-store pickup in Meteghan</p>
-          </article>
-          <article class="product-card shop-item" data-cat="food" data-featured="45" data-name="royal canin small adult" data-price="40.99">
-            <div class="product-img"><picture><source srcset="assets/food/rc-small-adult.webp" type="image/webp"><img src="assets/food/rc-small-adult.png" alt="Royal Canin Small Adult dry dog food bag" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Food</p>
-            <h3>Royal Canin Small Adult</h3>
-            <p class="product-model">Size Health Nutrition, dry</p>
-            <p class="product-desc">For small breed dogs from 10 months to 8 years old, 9 to 22 lb (4 to 10 kg).</p>
-            <p class="product-price">2 kg (4.4 lb) $40.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p><p class="product-ship-note">In-store pickup in Meteghan</p>
+            <p class="product-price">7.7 kg (17 lb) $87.99 CAD</p>
+            <p class="product-ship-note"><strong>Availability:</strong> <span class="shop-variant-avail">Out of stock</span></p>
+            <p class="product-ship-note">In-store pickup in Meteghan</p>
+            <div class="shop-variant-data" hidden data-variants="[{&quot;img&quot;:&quot;assets/food/rc-medium-puppy.png&quot;,&quot;webp&quot;:&quot;assets/food/rc-medium-puppy.webp&quot;,&quot;alt&quot;:&quot;Royal Canin Medium Puppy dry dog food bag&quot;,&quot;model&quot;:&quot;Size Health Nutrition, dry&quot;,&quot;desc&quot;:&quot;For medium breed puppies up to 12 months old, with an adult weight of 22 to 55 lb (10 to 25 kg).&quot;,&quot;priceHtml&quot;:&quot;7.7 kg (17 lb) $87.99 CAD&quot;,&quot;price&quot;:87.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[&quot;In-store pickup in Meteghan&quot;],&quot;label&quot;:&quot;Medium Puppy, 7.7 kg (17 lb)&quot;},{&quot;img&quot;:&quot;assets/food/rc-medium-puppy.png&quot;,&quot;webp&quot;:&quot;assets/food/rc-medium-puppy.webp&quot;,&quot;alt&quot;:&quot;Royal Canin Medium Puppy dry dog food bag&quot;,&quot;model&quot;:&quot;Size Health Nutrition, dry&quot;,&quot;desc&quot;:&quot;For medium breed puppies up to 12 months old, with an adult weight of 22 to 55 lb (10 to 25 kg).&quot;,&quot;priceHtml&quot;:&quot;13.6 kg (30 lb) $127.99 CAD&quot;,&quot;price&quot;:127.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[&quot;In-store pickup in Meteghan&quot;],&quot;label&quot;:&quot;Medium Puppy, 13.6 kg (30 lb)&quot;},{&quot;img&quot;:&quot;assets/food/rc-medium-adult.png&quot;,&quot;webp&quot;:&quot;assets/food/rc-medium-adult.webp&quot;,&quot;alt&quot;:&quot;Royal Canin Medium Adult dry dog food bag&quot;,&quot;model&quot;:&quot;Size Health Nutrition, dry&quot;,&quot;desc&quot;:&quot;For medium breed dogs from 12 months to 7 years, 22 to 55 lb (10 to 25 kg). An antioxidant complex and prebiotics help support natural defences.&quot;,&quot;priceHtml&quot;:&quot;7.7 kg (17 lb) $84.99 CAD&quot;,&quot;price&quot;:84.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[&quot;In-store pickup in Meteghan&quot;],&quot;label&quot;:&quot;Medium Adult, 7.7 kg (17 lb)&quot;},{&quot;img&quot;:&quot;assets/food/rc-medium-adult.png&quot;,&quot;webp&quot;:&quot;assets/food/rc-medium-adult.webp&quot;,&quot;alt&quot;:&quot;Royal Canin Medium Adult dry dog food bag&quot;,&quot;model&quot;:&quot;Size Health Nutrition, dry&quot;,&quot;desc&quot;:&quot;For medium breed dogs from 12 months to 7 years, 22 to 55 lb (10 to 25 kg). An antioxidant complex and prebiotics help support natural defences.&quot;,&quot;priceHtml&quot;:&quot;13.6 kg (30 lb) $124.99 CAD&quot;,&quot;price&quot;:124.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[&quot;In-store pickup in Meteghan&quot;],&quot;label&quot;:&quot;Medium Adult, 13.6 kg (30 lb)&quot;},{&quot;img&quot;:&quot;assets/food/rc-large-puppy.png&quot;,&quot;webp&quot;:&quot;assets/food/rc-large-puppy.webp&quot;,&quot;alt&quot;:&quot;Royal Canin Large Puppy dry dog food bag&quot;,&quot;model&quot;:&quot;Size Health Nutrition, dry&quot;,&quot;desc&quot;:&quot;For large breed puppies up to 15 months old, with an adult weight of 56 to 100 lb (25 to 45 kg).&quot;,&quot;priceHtml&quot;:&quot;7.7 kg (17 lb) $87.99 CAD&quot;,&quot;price&quot;:87.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[&quot;In-store pickup in Meteghan&quot;],&quot;label&quot;:&quot;Large Puppy, 7.7 kg (17 lb)&quot;},{&quot;img&quot;:&quot;assets/food/rc-large-puppy.png&quot;,&quot;webp&quot;:&quot;assets/food/rc-large-puppy.webp&quot;,&quot;alt&quot;:&quot;Royal Canin Large Puppy dry dog food bag&quot;,&quot;model&quot;:&quot;Size Health Nutrition, dry&quot;,&quot;desc&quot;:&quot;For large breed puppies up to 15 months old, with an adult weight of 56 to 100 lb (25 to 45 kg).&quot;,&quot;priceHtml&quot;:&quot;13.6 kg (30 lb) $127.99 CAD&quot;,&quot;price&quot;:127.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[&quot;In-store pickup in Meteghan&quot;],&quot;label&quot;:&quot;Large Puppy, 13.6 kg (30 lb)&quot;},{&quot;img&quot;:&quot;assets/food/rc-large-adult.png&quot;,&quot;webp&quot;:&quot;assets/food/rc-large-adult.webp&quot;,&quot;alt&quot;:&quot;Royal Canin Large Adult dry dog food bag&quot;,&quot;model&quot;:&quot;Size Health Nutrition, dry&quot;,&quot;desc&quot;:&quot;For large breed dogs over 15 months old, 56 to 100 lb (25 to 45 kg).&quot;,&quot;priceHtml&quot;:&quot;7.7 kg (17 lb) $84.99 CAD&quot;,&quot;price&quot;:84.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[&quot;In-store pickup in Meteghan&quot;],&quot;label&quot;:&quot;Large Adult, 7.7 kg (17 lb)&quot;},{&quot;img&quot;:&quot;assets/food/rc-large-adult.png&quot;,&quot;webp&quot;:&quot;assets/food/rc-large-adult.webp&quot;,&quot;alt&quot;:&quot;Royal Canin Large Adult dry dog food bag&quot;,&quot;model&quot;:&quot;Size Health Nutrition, dry&quot;,&quot;desc&quot;:&quot;For large breed dogs over 15 months old, 56 to 100 lb (25 to 45 kg).&quot;,&quot;priceHtml&quot;:&quot;13.6 kg (30 lb) $124.99 CAD&quot;,&quot;price&quot;:124.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[&quot;In-store pickup in Meteghan&quot;],&quot;label&quot;:&quot;Large Adult, 13.6 kg (30 lb)&quot;},{&quot;img&quot;:&quot;assets/food/rc-x-small-puppy.png&quot;,&quot;webp&quot;:&quot;assets/food/rc-x-small-puppy.webp&quot;,&quot;alt&quot;:&quot;Royal Canin X-Small Puppy dry dog food bag&quot;,&quot;model&quot;:&quot;Size Health Nutrition, dry&quot;,&quot;desc&quot;:&quot;For very small breed puppies up to 10 months old, with an adult weight up to 8 lb (3.6 kg).&quot;,&quot;priceHtml&quot;:&quot;1.4 kg (3 lb) $31.99 CAD&quot;,&quot;price&quot;:31.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[&quot;In-store pickup in Meteghan&quot;],&quot;label&quot;:&quot;X-Small Puppy, 1.4 kg (3 lb)&quot;},{&quot;img&quot;:&quot;assets/food/rc-x-small-adult.png&quot;,&quot;webp&quot;:&quot;assets/food/rc-x-small-adult.webp&quot;,&quot;alt&quot;:&quot;Royal Canin X-Small Adult dry dog food bag&quot;,&quot;model&quot;:&quot;Size Health Nutrition, dry&quot;,&quot;desc&quot;:&quot;For adult very small breed dogs over 10 months old, up to 8 lb (3.6 kg).&quot;,&quot;priceHtml&quot;:&quot;1.1 kg (2.5 lb) $31.99 CAD&quot;,&quot;price&quot;:31.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[&quot;In-store pickup in Meteghan&quot;],&quot;label&quot;:&quot;X-Small Adult, 1.1 kg (2.5 lb)&quot;},{&quot;img&quot;:&quot;assets/food/rc-small-puppy.png&quot;,&quot;webp&quot;:&quot;assets/food/rc-small-puppy.webp&quot;,&quot;alt&quot;:&quot;Royal Canin Small Puppy dry dog food bag&quot;,&quot;model&quot;:&quot;Size Health Nutrition, dry&quot;,&quot;desc&quot;:&quot;For small breed puppies up to 10 months old, with an adult weight of 9 to 22 lb (4 to 10 kg).&quot;,&quot;priceHtml&quot;:&quot;1.8 kg (4 lb) $36.99 CAD&quot;,&quot;price&quot;:36.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[&quot;In-store pickup in Meteghan&quot;],&quot;label&quot;:&quot;Small Puppy, 1.8 kg (4 lb)&quot;},{&quot;img&quot;:&quot;assets/food/rc-small-adult.png&quot;,&quot;webp&quot;:&quot;assets/food/rc-small-adult.webp&quot;,&quot;alt&quot;:&quot;Royal Canin Small Adult dry dog food bag&quot;,&quot;model&quot;:&quot;Size Health Nutrition, dry&quot;,&quot;desc&quot;:&quot;For small breed dogs from 10 months to 8 years old, 9 to 22 lb (4 to 10 kg).&quot;,&quot;priceHtml&quot;:&quot;2 kg (4.4 lb) $40.99 CAD&quot;,&quot;price&quot;:40.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[&quot;In-store pickup in Meteghan&quot;],&quot;label&quot;:&quot;Small Adult, 2 kg (4.4 lb)&quot;}]"></div>
           </article>
           <article class="product-card shop-item" data-cat="treats" data-featured="46" data-name="kettle craft tiny bites training treats" data-price="9.99">
             <div class="product-img"><picture><source srcset="assets/treats/kc-tiny-bites-170g.webp" type="image/webp"><img src="assets/treats/kc-tiny-bites-170g.png" alt="Kettle Craft Tiny Bites Training Treats bag" width="600" height="600" loading="lazy" decoding="async"></picture></div>
@@ -1108,21 +1055,22 @@
             <p class="product-desc">Soft treats kettle cooked in small batches, with pork liver and bacon. Made in Kelowna, BC.</p>
             <p class="product-price">170 g (6 oz) $9.49 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
           </article>
-          <article class="product-card shop-item" data-cat="leashes" data-featured="48" data-name="kong terrain retractable leash, medium" data-price="38.99">
+          <article class="product-card shop-item shop-item-variants" data-cat="leashes" data-featured="48" data-name="kong terrain retractable leash" data-price="38.99" data-prices="38.99,41.99">
             <div class="product-img"><picture><source srcset="assets/leashes/kong-terrain-medium-blue.webp" type="image/webp"><img src="assets/leashes/kong-terrain-medium-blue.png" alt="KONG Terrain retractable leash, medium, blue" width="600" height="600" loading="lazy" decoding="async"></picture></div>
             <p class="product-cat">Leashes</p>
-            <h3>KONG Terrain Retractable Leash, Medium</h3>
+            <h3>KONG Terrain Retractable Leash</h3>
+            <div class="shop-variant">
+              <label for="variant-kong-terrain-retractable-leash">Choose size</label>
+              <select id="variant-kong-terrain-retractable-leash" class="shop-variant-select">
+                <option value="0" selected>Medium</option>
+                <option value="1">Large</option>
+              </select>
+            </div>
             <p class="product-model">Model LPRT25, blue</p>
             <p class="product-desc">Retractable tape leash with 5 m (16 ft) of reach, for dogs up to 30 kg (66 lb). Soft grip handle with an intuitive brake and lock.</p>
-            <p class="product-price">$38.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
-          </article>
-          <article class="product-card shop-item" data-cat="leashes" data-featured="49" data-name="kong terrain retractable leash, large" data-price="41.99">
-            <div class="product-img"><picture><source srcset="assets/leashes/kong-terrain-large-black.webp" type="image/webp"><img src="assets/leashes/kong-terrain-large-black.png" alt="KONG Terrain retractable leash, large, black" width="600" height="600" loading="lazy" decoding="async"></picture></div>
-            <p class="product-cat">Leashes</p>
-            <h3>KONG Terrain Retractable Leash, Large</h3>
-            <p class="product-model">Model LPRT26, black</p>
-            <p class="product-desc">Retractable tape leash with 5 m (16 ft) of reach, for dogs up to 50 kg (110 lb). Soft grip handle with an intuitive brake and lock.</p>
-            <p class="product-price">$41.99 CAD</p><p class="product-ship-note"><strong>Availability:</strong> Out of stock</p>
+            <p class="product-price">$38.99 CAD</p>
+            <p class="product-ship-note"><strong>Availability:</strong> <span class="shop-variant-avail">Out of stock</span></p>
+            <div class="shop-variant-data" hidden data-variants="[{&quot;img&quot;:&quot;assets/leashes/kong-terrain-medium-blue.png&quot;,&quot;webp&quot;:&quot;assets/leashes/kong-terrain-medium-blue.webp&quot;,&quot;alt&quot;:&quot;KONG Terrain retractable leash, medium, blue&quot;,&quot;model&quot;:&quot;Model LPRT25, blue&quot;,&quot;desc&quot;:&quot;Retractable tape leash with 5 m (16 ft) of reach, for dogs up to 30 kg (66 lb). Soft grip handle with an intuitive brake and lock.&quot;,&quot;priceHtml&quot;:&quot;$38.99 CAD&quot;,&quot;price&quot;:38.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[],&quot;label&quot;:&quot;Medium&quot;},{&quot;img&quot;:&quot;assets/leashes/kong-terrain-large-black.png&quot;,&quot;webp&quot;:&quot;assets/leashes/kong-terrain-large-black.webp&quot;,&quot;alt&quot;:&quot;KONG Terrain retractable leash, large, black&quot;,&quot;model&quot;:&quot;Model LPRT26, black&quot;,&quot;desc&quot;:&quot;Retractable tape leash with 5 m (16 ft) of reach, for dogs up to 50 kg (110 lb). Soft grip handle with an intuitive brake and lock.&quot;,&quot;priceHtml&quot;:&quot;$41.99 CAD&quot;,&quot;price&quot;:41.99,&quot;avail&quot;:&quot;Out of stock&quot;,&quot;extra&quot;:[],&quot;label&quot;:&quot;Large&quot;}]"></div>
           </article>
           <article class="product-card shop-item" data-cat="leashes" data-featured="50" data-name="reflex leash 3/4 x 6 ft" data-price="16.17">
             <div class="product-img"><picture><source srcset="assets/leashes/reflex-leash-6ft-red-checker.webp" type="image/webp"><img src="assets/leashes/reflex-leash-6ft-red-checker.png" alt="Reflex nylon dog leash, 6 ft (1.8 m), red checker" width="600" height="600" loading="lazy" decoding="async"></picture></div>
@@ -1255,6 +1203,6 @@
     </div>
   </footer>
   <script src="js/main.js?v=20261108a" defer></script>
-  <script src="js/store.js?v=20261016a" defer></script>
+  <script src="js/store.js?v=20261219a" defer></script>
 </body>
 </html>
