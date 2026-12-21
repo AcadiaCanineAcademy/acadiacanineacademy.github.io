@@ -52,8 +52,13 @@
   </url>
   <url>
     <loc>https://acadiacanineacademy.com/contact.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://acadiacanineacademy.com/intake.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://acadiacanineacademy.com/breeding.html</loc>

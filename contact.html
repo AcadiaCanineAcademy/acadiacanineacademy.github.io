@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://docs.google.com https://*.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com mailto:">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://docs.google.com https://*.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com https://formsubmit.co mailto:">
   <title>Contact a Dog Trainer in Meteghan, NS | Acadia Canine Academy</title>
   <meta name="description" content="Contact Acadia Canine Academy at 8204 Hwy 1, Meteghan, NS, to book dog training or an in-home session anywhere in the Tri-County area. Call (905) 517-5473.">
   <link rel="canonical" href="https://acadiacanineacademy.com/contact.html">
@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700;800;900&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261219e">
+  <link rel="stylesheet" href="css/styles.css?v=20261221a">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -98,13 +98,13 @@
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.9 2H22l-6.8 7.8L23.2 22h-6.5l-5.1-6.7L5.8 22H2.7l7.3-8.3L.9 2h6.6l4.6 6.1L18.9 2zm-1.1 18h1.8L6.3 3.9H4.4L17.8 20z"/></svg>
           </a>
         </div>
-        <a class="btn btn-primary" href="contact.html">Get Started</a>
+        <a class="btn btn-primary" href="intake.html">Intake Form</a>
       </nav>
     </div>
   </header>
   <div class="promo-banner" role="region" aria-label="New Year Special">
     <div class="container promo-banner-inner">
-      <p><strong>New Year Special:</strong> 20% off training packages and sessions all January. <a href="contact.html">Book a free consultation</a></p>
+      <p><strong>New Year Special:</strong> 20% off training packages and sessions all January. <a href="intake.html">Book a free consultation</a></p>
     </div>
   </div>
 
@@ -112,8 +112,9 @@
     <header class="page-hero">
       <div class="container">
         <p class="eyebrow">Contact</p>
-        <h1>Get in touch about dog training.</h1>
-        <p class="lead">Questions about programs or your dog’s needs? Visit us at 8204 Hwy 1 in Meteghan, or book an in-home session anywhere in the Tri-County area. Send an inquiry and we’ll get back to you within 1 to 2 business days.</p>
+        <h1>Get in touch.</h1>
+        <p class="lead">Questions about programs, orders, or anything else? Send a message and we will get back to you within 1 to 2 business days. If you want to start training, a consultation, or a home visit, please use the Intake Form.</p>
+        <p><a class="btn btn-primary" href="intake.html">Intake Form</a></p>
         <p class="fr-sub fr-sub-hero" lang="fr">Acadia Canine Academy, fondée par Ryan R. McKenzie, fondateur et entraîneur en chef, offre le dressage de chiens et l’éducation canine à Meteghan. Les séances se déroulent en anglais. Les familles francophones sont toujours les bienvenues.</p>
       </div>
     </header>
@@ -159,6 +160,10 @@
               </p>
             </li>
           </ul>
+          <div class="note-box contact-intake-cta">
+            Starting training, booking a consultation, or requesting a home visit? Fill out the Intake Form so we have what we need before we talk.
+            <div><a class="btn btn-primary" href="intake.html">Intake Form</a></div>
+          </div>
           <div class="note-box">
             Puppy Foundations, Functional Obedience, Advanced Obedience and Board and Train are available. Open a program on our <a href="training.html">Training page</a> to see details and pricing, including Seniors Rates. Free walk-in consultations. In-home sessions are available anywhere in the Tri-County area.
           </div>
@@ -166,7 +171,9 @@
         </div>
 
         <form id="contact-form" class="contact-form" action="mailto:acadiacanineacademy@gmail.com" method="get" enctype="text/plain">
-          <h2>Send an inquiry</h2>
+          <h2>Contact Us</h2>
+          <p class="form-hint" style="margin-top:0;margin-bottom:1rem">This form is for general questions. Training, consultations and home visits go through the <a href="intake.html">Intake Form</a>.</p>
+          <input type="text" id="website" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="form-row">
             <label for="name">Your Name <span aria-hidden="true">*</span></label>
             <input id="name" name="name" type="text" required data-req="Please enter your name." autocomplete="name" placeholder="Full name">
@@ -176,209 +183,26 @@
             <input id="email" name="email" type="email" required data-req="Please enter your email address so we can reply." autocomplete="email" placeholder="Your email address">
           </div>
           <div class="form-row">
-            <label for="phone">Phone <span class="text-dim" id="phone-optional">(optional)</span><span id="phone-required" aria-hidden="true" hidden>*</span></label>
+            <label for="phone">Phone <span class="text-dim">(optional)</span></label>
             <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(xxx) xxx-xxxx">
           </div>
-          <div class="form-row" id="dog-type-row">
-            <label for="dog-type">Dog Type</label>
-            <select id="dog-type" name="dog-type">
-              <option value="Puppy">Puppy</option>
-              <option value="Adult">Adult</option>
-              <option value="Reactive / high-needs">Reactive / high-needs</option>
-              <option value="Not sure / other">Not sure / other</option>
-            </select>
-          </div>
           <div class="form-row">
-            <label for="program">Program Interest</label>
-            <select id="program" name="program">
-              <option value="Free consultation">Free consultation</option>
-              <option value="Home visit (in-home session)" data-slug="home-visit">Home visit (in-home session)</option>
-              <option value="Puppy Foundations">Puppy Foundations</option>
-              <option value="Functional Obedience">Functional Obedience</option>
-              <option value="Advanced Obedience">Advanced Obedience</option>
-              <option value="Rehab">Rehab</option>
-              <option value="Board and Train">Board and Train</option>
-              <option value="Future Maso Mastiff litters" data-slug="breeding">Future Maso Mastiff litters</option>
-              <option value="E-Collar Technologies order" data-slug="ect-order">E-Collar Technologies order</option>
+            <label for="topic">What is this about?</label>
+            <select id="topic" name="topic">
               <option value="General inquiry">General inquiry</option>
+              <option value="Future Maso Mastiff litters">Future Maso Mastiff litters</option>
+              <option value="E-Collar Technologies order">E-Collar Technologies order</option>
+              <option value="Books or store">Books or store</option>
+              <option value="Other">Other</option>
             </select>
           </div>
-          <fieldset id="home-visit" class="hv-fieldset" hidden disabled aria-describedby="hv-intro">
-            <legend>Home visit intake</legend>
-            <p id="hv-intro" class="hv-intro">In-home sessions are available anywhere in the Tri-County area. Farther away? Call or message to ask first. These answers help us prepare before we drive out. Fields marked * are required.</p>
-
-            <h3 class="hv-h">Where and when</h3>
-            <div class="form-grid">
-              <div class="form-row">
-                <label for="hv-community">Community / town <span aria-hidden="true">*</span></label>
-                <input id="hv-community" name="hv-community" type="text" required data-req="Please enter your community or town." autocomplete="address-level2" placeholder="e.g. Meteghan River" maxlength="40">
-              </div>
-              <div class="form-row">
-                <label for="hv-address">Civic address or landmark <span aria-hidden="true">*</span></label>
-                <input id="hv-address" name="hv-address" type="text" required data-req="Please enter your civic address or a nearby landmark." autocomplete="street-address" maxlength="80">
-              </div>
-            </div>
-            <div class="form-row">
-              <label for="hv-times">Preferred days and times <span aria-hidden="true">*</span></label>
-              <input id="hv-times" name="hv-times" type="text" required data-req="Please tell us which days and times suit you." placeholder="e.g. weekday evenings, Saturday morning" maxlength="80">
-            </div>
-
-            <h3 class="hv-h">Your dog</h3>
-            <div class="form-grid">
-              <div class="form-row">
-                <label for="hv-dog-name">Dog’s name <span aria-hidden="true">*</span></label>
-                <input id="hv-dog-name" name="hv-dog-name" type="text" required data-req="Please enter your dog’s name." maxlength="30">
-              </div>
-              <div class="form-row">
-                <label for="hv-breed">Breed or mix <span aria-hidden="true">*</span></label>
-                <input id="hv-breed" name="hv-breed" type="text" required data-req="Please enter the breed or mix (a best guess is fine)." placeholder="A best guess is fine" maxlength="40">
-              </div>
-              <div class="form-row">
-                <label for="hv-age">Age <span aria-hidden="true">*</span></label>
-                <input id="hv-age" name="hv-age" type="text" required data-req="Please enter your dog’s age (a best guess is fine)." placeholder="e.g. 10 weeks, 3 years" maxlength="20">
-              </div>
-              <div class="form-row">
-                <label for="hv-weight">Approx. weight <span class="text-dim">(optional)</span></label>
-                <input id="hv-weight" name="hv-weight" type="text" placeholder="e.g. 60 lb (27 kg)" maxlength="15">
-              </div>
-              <div class="form-row">
-                <label for="hv-sex">Sex <span aria-hidden="true">*</span></label>
-                <select id="hv-sex" name="hv-sex" required data-req="Please choose your dog’s sex.">
-                  <option value="">Choose</option>
-                  <option value="Male">Male</option>
-                  <option value="Female">Female</option>
-                </select>
-              </div>
-              <div class="form-row">
-                <label for="hv-fixed">Spayed / neutered <span aria-hidden="true">*</span></label>
-                <select id="hv-fixed" name="hv-fixed" required data-req="Please choose yes, no or not sure.">
-                  <option value="">Choose</option>
-                  <option value="Yes">Yes</option>
-                  <option value="No">No</option>
-                  <option value="Not sure">Not sure</option>
-                </select>
-              </div>
-            </div>
-            <div class="form-row">
-              <label for="hv-history">How long have you had your dog, and where from? <span class="text-dim">(optional)</span></label>
-              <input id="hv-history" name="hv-history" type="text" placeholder="e.g. 2 years, from a breeder / rescue" maxlength="60">
-            </div>
-            <div class="form-row" role="radiogroup" aria-labelledby="hv-vacc-label" data-group="hv-vacc" data-req="Please tell us if vaccinations are up to date.">
-              <span class="group-label" id="hv-vacc-label">Vaccinations up to date? <span aria-hidden="true">*</span></span>
-              <div class="choice-row">
-                <label><input type="radio" name="hv-vacc" value="Yes"> Yes</label>
-                <label><input type="radio" name="hv-vacc" value="No"> No</label>
-                <label><input type="radio" name="hv-vacc" value="Not sure"> Not sure</label>
-              </div>
-            </div>
-            <div class="form-row" role="radiogroup" aria-labelledby="hv-bite-label" data-group="hv-bite" data-req="Please answer the bite and aggression question. It keeps everyone safe.">
-              <span class="group-label" id="hv-bite-label">Has your dog ever bitten, snapped at or shown aggression toward a person or animal? <span aria-hidden="true">*</span></span>
-              <div class="choice-row">
-                <label><input type="radio" name="hv-bite" value="Yes"> Yes</label>
-                <label><input type="radio" name="hv-bite" value="No"> No</label>
-              </div>
-            </div>
-            <div class="form-row" id="hv-bite-details-row" hidden>
-              <label for="hv-bite-details">What happened? Who or what, and when <span aria-hidden="true">*</span></label>
-              <textarea id="hv-bite-details" name="hv-bite-details" class="short" data-req="Please give a few details about the bite or aggression. Honest answers help us keep everyone safe." maxlength="200" disabled></textarea>
-              <p class="field-help">Please be honest. This is only used to keep everyone safe and plan the right approach.</p>
-            </div>
-
-            <h3 class="hv-h">What you need help with</h3>
-            <div class="form-row" role="group" aria-labelledby="hv-concerns-label" data-group="hv-concerns" data-req="Please tick at least one main concern.">
-              <span class="group-label" id="hv-concerns-label">Main concerns (tick all that apply) <span aria-hidden="true">*</span></span>
-              <div class="check-grid">
-                <label><input type="checkbox" name="hv-concerns" value="Pulling"> Pulling on leash</label>
-                <label><input type="checkbox" name="hv-concerns" value="Jumping"> Jumping</label>
-                <label><input type="checkbox" name="hv-concerns" value="Recall"> Recall (coming when called)</label>
-                <label><input type="checkbox" name="hv-concerns" value="Reactive to dogs"> Reactive to dogs</label>
-                <label><input type="checkbox" name="hv-concerns" value="Reactive to people"> Reactive to people</label>
-                <label><input type="checkbox" name="hv-concerns" value="Aggression"> Aggression</label>
-                <label><input type="checkbox" name="hv-concerns" value="Anxiety/fear"> Anxiety or fear</label>
-                <label><input type="checkbox" name="hv-concerns" value="House training"> House training</label>
-                <label><input type="checkbox" name="hv-concerns" value="Puppy basics"> Puppy basics</label>
-                <label><input type="checkbox" name="hv-concerns" value="Other"> Other</label>
-              </div>
-            </div>
-            <div class="form-row">
-              <label for="hv-problem">Describe the main problem: what happens, where and how often <span aria-hidden="true">*</span></label>
-              <textarea id="hv-problem" name="hv-problem" class="short" required data-req="Please describe the main problem in a sentence or two." maxlength="250"></textarea>
-            </div>
-            <div class="form-row">
-              <label for="hv-goals">What would success look like for you? <span aria-hidden="true">*</span></label>
-              <textarea id="hv-goals" name="hv-goals" class="short" required data-req="Please tell us your main goal." maxlength="150" placeholder="e.g. calm walks past other dogs"></textarea>
-            </div>
-
-            <h3 class="hv-h">Your home</h3>
-            <div class="form-grid">
-              <div class="form-row">
-                <label for="hv-adults">Adults in the home <span class="text-dim">(optional)</span></label>
-                <input id="hv-adults" name="hv-adults" type="text" inputmode="numeric" maxlength="10" placeholder="e.g. 2">
-              </div>
-              <div class="form-row">
-                <label for="hv-kids">Children and their ages <span class="text-dim">(optional)</span></label>
-                <input id="hv-kids" name="hv-kids" type="text" maxlength="40" placeholder="e.g. 7 and 10, or none">
-              </div>
-            </div>
-            <div class="form-row">
-              <label for="hv-pets">Other pets <span class="text-dim">(optional)</span></label>
-              <input id="hv-pets" name="hv-pets" type="text" maxlength="50" placeholder="e.g. 1 cat, 1 older dog">
-            </div>
-            <div class="form-grid">
-              <div class="form-row">
-                <label for="hv-yard">Fenced yard? <span class="text-dim">(optional)</span></label>
-                <select id="hv-yard" name="hv-yard">
-                  <option value="">Choose</option>
-                  <option value="Yes">Yes</option>
-                  <option value="Partly">Partly</option>
-                  <option value="No">No</option>
-                </select>
-              </div>
-              <div class="form-row">
-                <label for="hv-stairs">Stairs to get in? <span class="text-dim">(optional)</span></label>
-                <select id="hv-stairs" name="hv-stairs">
-                  <option value="">Choose</option>
-                  <option value="Yes">Yes</option>
-                  <option value="No">No</option>
-                </select>
-              </div>
-            </div>
-            <div class="form-row">
-              <label for="hv-arrival">Parking, access, or anything we should know when we arrive <span class="text-dim">(optional)</span></label>
-              <textarea id="hv-arrival" name="hv-arrival" class="short" maxlength="150" placeholder="e.g. long driveway, other dogs loose in the yard"></textarea>
-            </div>
-            <div class="form-row" role="group" aria-labelledby="hv-tools-label">
-              <span class="group-label" id="hv-tools-label">Equipment you use now <span class="text-dim">(optional)</span></span>
-              <div class="check-grid">
-                <label><input type="checkbox" name="hv-tools" value="Flat collar"> Flat collar</label>
-                <label><input type="checkbox" name="hv-tools" value="Harness"> Harness</label>
-                <label><input type="checkbox" name="hv-tools" value="Leash"> Leash</label>
-                <label><input type="checkbox" name="hv-tools" value="Long line"> Long line</label>
-                <label><input type="checkbox" name="hv-tools" value="E-collar"> E-collar</label>
-                <label><input type="checkbox" name="hv-tools" value="Other"> Other</label>
-                <label><input type="checkbox" name="hv-tools" value="None"> None</label>
-              </div>
-            </div>
-            <div class="form-row">
-              <label for="hv-vet">Vet clinic <span class="text-dim">(optional)</span></label>
-              <input id="hv-vet" name="hv-vet" type="text" maxlength="40">
-            </div>
-
-            <h3 class="hv-h">Before we visit</h3>
-            <div class="form-row ack-list" role="group" aria-labelledby="hv-ack-label" data-group="hv-ack" data-all="1" data-req="Please tick all three boxes to continue.">
-              <span class="group-label" id="hv-ack-label">Please confirm <span aria-hidden="true">*</span></span>
-              <label><input type="checkbox" name="hv-ack" value="info accurate"> The information I have given is accurate and complete.</label>
-              <label><input type="checkbox" name="hv-ack" value="dog secured on arrival"> My dog will be secured (leashed, crated or behind a door) when the trainer arrives.</label>
-              <label><input type="checkbox" name="hv-ack" value="no guarantee"> I understand that dogs are living animals and real results depend on consistency at home, so Acadia Canine Academy does not promise outcomes. What ACA does guarantee is dedicated, professional coaching to set me and my dog up for success.</label>
-            </div>
-          </fieldset>
           <div class="form-row">
-            <label for="message"><span id="message-label">Tell us about your dog</span> <span id="message-req" aria-hidden="true">*</span><span id="message-opt" class="text-dim" hidden>(optional)</span></label>
-            <textarea id="message" name="message" required data-req="Please tell us a little about your dog." placeholder="Breed, age, goals, challenges…"></textarea>
+            <label for="message">Your message <span aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" required data-req="Please enter your message." placeholder="How can we help?"></textarea>
           </div>
           <p id="form-status" class="form-status" role="alert" hidden></p>
-          <button class="btn btn-primary" type="submit" id="submit-btn">Send Inquiry</button>
-          <p class="form-hint">Opens your email app with a pre-filled inquiry. No account or backend required.</p>
+          <button class="btn btn-primary" type="submit" id="submit-btn">Send Message</button>
+          <p class="form-hint">Opens your email app with a pre-filled message. No account or backend required.</p>
         </form>
       </div>
     </section>
@@ -406,6 +230,7 @@
             <li><a href="insights.html">Insights</a></li>
             <li><a href="glossary.html">Glossary</a></li>
             <li><a href="faq.html">FAQ</a></li>
+            <li><a href="intake.html">Intake Form</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -445,6 +270,6 @@
       </div>
     </div>
   </footer>
-  <script src="js/main.js?v=20261108a" defer></script>
+  <script src="js/main.js?v=20261221b" defer></script>
 </body>
 </html>

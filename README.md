@@ -2,7 +2,7 @@
 
 Fee-free public website for **acadiacanineacademy.com**.
 
-Plain HTML + CSS (+ minimal JS for mobile nav and mailto contact form). No build step, no Node server, no Stripe, no auth, no client portal.
+Plain HTML + CSS (+ minimal JS for mobile nav, the mailto Contact Us form, and the Intake Form). No build step, no Node server, no Stripe, no auth, no client portal.
 
 ## Preview locally
 
@@ -33,6 +33,7 @@ Any free port works (`python3 -m http.server 5500`, etc.). You can also open `in
 | `rehabilitation.html` | Training > Rehabilitation |
 | `store.html` | Store |
 | `contact.html` | Contact |
+| `intake.html` | Intake Form |
 
 Assets live in `assets/` (copied from `../airo-assets/`; originals untouched).
 
@@ -44,8 +45,8 @@ Recommended: set the document root so `index.html` is the homepage and paths lik
 
 ## Notes for Ryan
 
-- Public contact address is info@acadiacanineacademy.com (contact page and footer). Inquiry forms deliver to acadiacanineacademy@gmail.com via the mailto in `js/main.js` and the contact form action. Do not list a personal Gmail, and do not send forms to ryan@acadiacanineacademy.com or info@.
+- Public contact address is info@acadiacanineacademy.com (contact page and footer). The plain Contact Us form still opens a mailto to acadiacanineacademy@gmail.com via `js/main.js`. The Intake Form posts to the same Gmail inbox through FormSubmit.co, including optional dog photos. Do not list a personal Gmail, and do not send forms to ryan@acadiacanineacademy.com or info@.
 - Social: Facebook, Instagram, YouTube, X. See `../SOCIAL_LINKS.md`.
 - Puppy Foundations, Functional Obedience, Advanced Obedience and the Monday to Sunday Board and Train Bootcamp are available. Behaviour Modification is still marked Coming Soon. No session prices are posted. Contact us for pricing. Walk-in consultations welcome; in-home sessions anywhere in the Municipality of Clare (farther by request).
-- Choosing "Home visit" on the contact form (or opening `contact.html?program=home-visit`) reveals a required home-visit intake. The answers go into the pre-filled email (subject "Home visit request: <dog>, <community>"), kept under about 1800 characters.
+- Training, consultations and home visits use the Intake Form at `intake.html`. Old links such as `contact.html?program=home-visit` redirect there. Only owner name, email, dog name and main concern are required. Dog photos are optional (JPG or PNG, under 5 MB). The first FormSubmit delivery needs a one-time confirmation email sent to acadiacanineacademy@gmail.com.
 - Four paperback books by Ryan R. McKenzie, with free preview PDFs. No Apex Protocol.
