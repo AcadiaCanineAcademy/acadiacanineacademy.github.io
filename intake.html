@@ -157,15 +157,9 @@
               <label for="street">Street address <span class="text-dim">(optional)</span></label>
               <input id="street" name="Street address" type="text" autocomplete="street-address" maxlength="80">
             </div>
-            <div class="form-grid">
-              <div class="form-row">
-                <label for="community">Community or town <span class="text-dim">(optional)</span></label>
-                <input id="community" name="Community or town" type="text" autocomplete="address-level2" placeholder="for example Meteghan River" maxlength="40">
-              </div>
-              <div class="form-row">
-                <label for="found">How did you find Acadia Canine Academy? <span class="text-dim">(optional)</span></label>
-                <input id="found" name="How they found ACA" type="text" placeholder="for example Google, Facebook, a friend" maxlength="80">
-              </div>
+            <div class="form-row">
+              <label for="community">Community or town <span class="text-dim">(optional)</span></label>
+              <input id="community" name="Community or town" type="text" autocomplete="address-level2" placeholder="for example Meteghan River" maxlength="40">
             </div>
             <div class="form-row" role="radiogroup" aria-labelledby="contact-pref-label">
               <span class="group-label" id="contact-pref-label">Preferred contact method <span class="text-dim">(optional)</span></span>
@@ -452,6 +446,25 @@
             <div class="form-row">
               <label for="notes">Anything else we should know <span class="text-dim">(optional)</span></label>
               <textarea id="notes" name="Anything else" class="short" maxlength="400"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset class="hv-fieldset">
+            <legend>How you found us</legend>
+            <div class="form-row">
+              <label for="hear-about">How did you hear about us? <span class="text-dim">(optional)</span></label>
+              <select id="hear-about" name="How did you hear about us">
+                <option value="">Select an option...</option>
+                <option value="Google">Google</option>
+                <option value="Social media">Social media</option>
+                <option value="Friend">Friend</option>
+                <option value="Vet or pet store">Vet or pet store</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="hear-about-details">Referred by or details <span class="text-dim">(optional)</span></label>
+              <input id="hear-about-details" name="Referred by or details" type="text" maxlength="80" placeholder="A name or short note, if you like">
             </div>
           </fieldset>
 
