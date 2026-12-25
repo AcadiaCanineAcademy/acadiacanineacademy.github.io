@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://docs.google.com https://*.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com https://formsubmit.co mailto:">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://docs.google.com https://*.google.com; connect-src 'self' https://aca-checkout.acadiacanineacademy.workers.dev; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com https://formsubmit.co mailto:">
   <title>Canine Rehabilitation by Ryan R. McKenzie | Acadia Canine Academy</title>
   <meta name="description" content="Canine Rehabilitation by Ryan R. McKenzie: a practical guide to rehabilitating reactive, aggressive and high-needs dogs, with safety, management and conditioning. In stock at $48.99 CAD.">
   <link rel="canonical" href="https://acadiacanineacademy.com/canine-rehabilitation.html">
@@ -30,6 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700;800;900&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css?v=20261221a">
+  <link rel="stylesheet" href="css/cart.css?v=20261225a">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -152,6 +153,7 @@
           <p class="book-availability"><span class="book-stock book-stock-in">In stock</span></p>
           <div class="book-purchase-actions">
             <a class="btn btn-primary btn-lg book-buy" data-buy="stripe" href="https://buy.stripe.com/7sY8wQfzucnE5JN1XzbZe0u" target="_blank" rel="noopener" aria-label="Buy Canine Rehabilitation, $48.99 CAD (opens in a new tab)">Buy Now</a>
+            <button type="button" class="btn btn-ghost btn-lg cart-add" data-add-to-cart="price_1URHk1LJgbfuXRRyDFhN0k2i" aria-label="Add Canine Rehabilitation (Paperback) to cart">Add to Cart</button>
             <a class="btn btn-ghost btn-lg book-preview" href="assets/previews/canine-rehabilitation-free-preview.pdf" target="_blank" rel="noopener" download aria-label="Free preview of Canine Rehabilitation (PDF)">Free preview</a>
           </div>
         </div>
@@ -360,5 +362,6 @@
     </div>
   </footer>
   <script src="js/main.js?v=20261221b" defer></script>
+  <script src="js/cart.js?v=20261225a" defer></script>
 </body>
 </html>
