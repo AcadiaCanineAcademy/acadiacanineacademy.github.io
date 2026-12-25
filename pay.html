@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://docs.google.com https://*.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com https://formsubmit.co mailto:">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://docs.google.com https://*.google.com; connect-src 'self' https://aca-checkout.acadiacanineacademy.workers.dev; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com https://formsubmit.co mailto:">
   <title>Make a Payment | Acadia Canine Academy</title>
   <meta name="description" content="Pay online for your Acadia Canine Academy training package or single session. For clients who have completed a consultation or confirmed their booking.">
   <link rel="canonical" href="https://acadiacanineacademy.com/pay.html">
@@ -15,6 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700;800;900&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css?v=20261221a">
+  <link rel="stylesheet" href="css/cart.css?v=20261225a">
   <style>
     .pay-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin: 1.5rem 0 0; }
     .pay-card { display: flex; flex-direction: column; gap: 0.6rem; }
@@ -25,6 +26,7 @@
     .pay-card .pay-summary { margin: 0; color: var(--text-muted); }
     .pay-card .pay-discount { margin: 0; font-size: 0.92rem; color: var(--accent); }
     .pay-card .btn { margin-top: auto; align-self: flex-start; }
+    .pay-card .pay-actions .btn { margin-top: 0; }
     .pay-note { margin-top: 1.5rem; }
     .pay-note p { margin: 0; }
     .pay-code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--white); font-weight: 700; }
@@ -103,7 +105,10 @@
             <p class="pay-summary">12 in-home sessions over 6 weeks for puppies 8 to 16 weeks, including a complimentary PDF copy of How To Train Your Puppy.</p>
             <p class="pay-price"><strong>$1,650</strong> <span>CAD</span></p>
             <p class="pay-discount">January Special or Seniors Rate: $1,320 CAD with a promo code</p>
-            <a class="btn btn-primary btn-lg" data-buy="stripe" href="https://buy.stripe.com/00waEYfzu9bsdcf9q1bZe0m" target="_blank" rel="noopener" aria-label="Pay for Puppy Foundations, $1,650 CAD (opens Stripe checkout in a new tab)">Pay Now</a>
+            <div class="pay-actions">
+              <a class="btn btn-primary btn-lg" data-buy="stripe" href="https://buy.stripe.com/00waEYfzu9bsdcf9q1bZe0m" target="_blank" rel="noopener" aria-label="Pay for Puppy Foundations, $1,650 CAD (opens Stripe checkout in a new tab)">Pay Now</a>
+              <button type="button" class="btn btn-ghost btn-lg cart-add" data-add-to-cart="price_1UqKIkLJgbfuXRRyEOlxL59w" aria-label="Add Puppy Foundations to cart">Add to Cart</button>
+            </div>
           </article>
           <article class="card pay-card" aria-labelledby="pay-2">
             <p class="meta">12 sessions over 6 weeks</p>
@@ -111,7 +116,10 @@
             <p class="pay-summary">12 in-home sessions over 6 weeks that turn the basics into reliable everyday manners.</p>
             <p class="pay-price"><strong>$1,650</strong> <span>CAD</span></p>
             <p class="pay-discount">January Special or Seniors Rate: $1,320 CAD with a promo code</p>
-            <a class="btn btn-primary btn-lg" data-buy="stripe" href="https://buy.stripe.com/5kQeVe0EA4Vcb47gStbZe0n" target="_blank" rel="noopener" aria-label="Pay for Functional Obedience, $1,650 CAD (opens Stripe checkout in a new tab)">Pay Now</a>
+            <div class="pay-actions">
+              <a class="btn btn-primary btn-lg" data-buy="stripe" href="https://buy.stripe.com/5kQeVe0EA4Vcb47gStbZe0n" target="_blank" rel="noopener" aria-label="Pay for Functional Obedience, $1,650 CAD (opens Stripe checkout in a new tab)">Pay Now</a>
+              <button type="button" class="btn btn-ghost btn-lg cart-add" data-add-to-cart="price_1UqKIoLJgbfuXRRyPBXGk8Ta" aria-label="Add Functional Obedience to cart">Add to Cart</button>
+            </div>
           </article>
           <article class="card pay-card" aria-labelledby="pay-3">
             <p class="meta">12 sessions over 6 weeks</p>
@@ -119,7 +127,10 @@
             <p class="pay-summary">12 in-home sessions over 6 weeks for higher standards and off-leash reliability.</p>
             <p class="pay-price"><strong>$1,650</strong> <span>CAD</span></p>
             <p class="pay-discount">January Special or Seniors Rate: $1,320 CAD with a promo code</p>
-            <a class="btn btn-primary btn-lg" data-buy="stripe" href="https://buy.stripe.com/8x214odrmbjA4FJeKlbZe0o" target="_blank" rel="noopener" aria-label="Pay for Advanced Obedience, $1,650 CAD (opens Stripe checkout in a new tab)">Pay Now</a>
+            <div class="pay-actions">
+              <a class="btn btn-primary btn-lg" data-buy="stripe" href="https://buy.stripe.com/8x214odrmbjA4FJeKlbZe0o" target="_blank" rel="noopener" aria-label="Pay for Advanced Obedience, $1,650 CAD (opens Stripe checkout in a new tab)">Pay Now</a>
+              <button type="button" class="btn btn-ghost btn-lg cart-add" data-add-to-cart="price_1UqKIpLJgbfuXRRyNLk8nGDQ" aria-label="Add Advanced Obedience to cart">Add to Cart</button>
+            </div>
           </article>
           <article class="card pay-card" aria-labelledby="pay-4">
             <p class="meta">Monday to Sunday</p>
@@ -127,7 +138,10 @@
             <p class="pay-summary">A Monday to Sunday stay with us, overnights included, with one dog at a time.</p>
             <p class="pay-price"><strong>$1,850</strong> <span>CAD</span></p>
             <p class="pay-discount">January Special or Seniors Rate: $1,480 CAD with a promo code</p>
-            <a class="btn btn-primary btn-lg" data-buy="stripe" href="https://buy.stripe.com/8x228s8729bsfkn9q1bZe0p" target="_blank" rel="noopener" aria-label="Pay for 1 Week Board and Train Bootcamp, $1,850 CAD (opens Stripe checkout in a new tab)">Pay Now</a>
+            <div class="pay-actions">
+              <a class="btn btn-primary btn-lg" data-buy="stripe" href="https://buy.stripe.com/8x228s8729bsfkn9q1bZe0p" target="_blank" rel="noopener" aria-label="Pay for 1 Week Board and Train Bootcamp, $1,850 CAD (opens Stripe checkout in a new tab)">Pay Now</a>
+              <button type="button" class="btn btn-ghost btn-lg cart-add" data-add-to-cart="price_1UqKIrLJgbfuXRRyVfeoiahU" aria-label="Add 1 Week Board and Train Bootcamp to cart">Add to Cart</button>
+            </div>
           </article>
           <article class="card pay-card" aria-labelledby="pay-5">
             <p class="meta">1 to 2 hours</p>
@@ -135,7 +149,10 @@
             <p class="pay-summary">One in-home training session of 1 to 2 hours.</p>
             <p class="pay-price"><strong>$175</strong> <span>CAD</span></p>
             <p class="pay-discount">January Special or Seniors Rate: $140 CAD with a promo code</p>
-            <a class="btn btn-primary btn-lg" data-buy="stripe" href="https://buy.stripe.com/cNi00kbje0EW7RVgStbZe0q" target="_blank" rel="noopener" aria-label="Pay for Single Training Session, $175 CAD (opens Stripe checkout in a new tab)">Pay Now</a>
+            <div class="pay-actions">
+              <a class="btn btn-primary btn-lg" data-buy="stripe" href="https://buy.stripe.com/cNi00kbje0EW7RVgStbZe0q" target="_blank" rel="noopener" aria-label="Pay for Single Training Session, $175 CAD (opens Stripe checkout in a new tab)">Pay Now</a>
+              <button type="button" class="btn btn-ghost btn-lg cart-add" data-add-to-cart="price_1UqKItLJgbfuXRRyM1WAhtun" aria-label="Add Single Training Session to cart">Add to Cart</button>
+            </div>
           </article>
         </div>
         <p class="note-box pay-note">Prices are in Canadian dollars and are the same in your home or in Meteghan. Questions about your payment? Call (905) 517-5473 or email <a href="mailto:info@acadiacanineacademy.com">info@acadiacanineacademy.com</a>.</p>
@@ -208,5 +225,6 @@
     </div>
   </footer>
   <script src="js/main.js?v=20261221b" defer></script>
+  <script src="js/cart.js?v=20261225a" defer></script>
 </body>
 </html>

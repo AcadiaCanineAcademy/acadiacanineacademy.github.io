@@ -1,0 +1,223 @@
+/* Acadia Canine Academy cart: header button, slide-out drawer, Add to Cart buttons. */
+
+/* Header cart button */
+.cart-toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 42px;
+  height: 42px;
+  margin-left: auto;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid var(--accent-border);
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.cart-toggle:hover,
+.cart-toggle[aria-expanded="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--white);
+}
+.cart-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cart-toggle svg { width: 22px; height: 22px; }
+.cart-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--accent-strong);
+  color: var(--bg);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 19px;
+  text-align: center;
+}
+.cart-badge[hidden] { display: none; }
+/* Sits right after the cart button on desktop. */
+.site-header .header-inner > .cart-toggle + .nav-toggle + .nav { margin-left: 0.35rem; }
+
+@media (max-width: 860px) {
+  /* Keep brand, cart and Menu on one row. */
+  .site-header .header-inner { gap: 0.5rem; }
+  .site-header .brand { min-width: 0; }
+  /* Let the name wrap onto two lines instead of truncating next to the cart button. */
+  .site-header .brand span { white-space: normal; line-height: 1.1; }
+  .cart-toggle { margin-left: auto; width: 40px; height: 40px; }
+  .site-header .nav-toggle { flex: 0 0 auto; }
+}
+@media (max-width: 380px) {
+  .site-header .brand { gap: 0.5rem; }
+  .site-header .brand span { font-size: 1rem; }
+  .site-header .brand img { width: 38px; height: 38px; }
+  .site-header .header-inner { gap: 0.4rem; }
+}
+
+/* Overlay and drawer */
+.cart-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(4, 8, 16, 0.6);
+}
+.cart-overlay[hidden] { display: none; }
+.cart-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 210;
+  display: flex;
+  flex-direction: column;
+  width: min(420px, 100vw);
+  background: var(--bg-elevated);
+  color: var(--text);
+  border-left: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  animation: cart-slide-in 0.22s ease-out;
+}
+.cart-drawer[hidden] { display: none; }
+.cart-drawer:focus { outline: none; }
+@keyframes cart-slide-in {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cart-drawer { animation: none; }
+}
+body.cart-open { overflow: hidden; }
+
+.cart-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+.cart-drawer-title { margin: 0; font-size: 1.5rem; color: var(--white); }
+.cart-close {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.cart-close:hover { background: var(--accent-soft); color: var(--white); }
+.cart-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.cart-drawer-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 0.5rem 1.25rem;
+}
+.cart-empty { padding: 2rem 0; text-align: center; color: var(--text-muted); }
+.cart-empty-links a { font-weight: 600; }
+
+.cart-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.cart-item-info p { margin: 0; }
+.cart-item-title { font-weight: 600; color: var(--white); }
+.cart-item-unit { font-size: 0.9rem; color: var(--text-muted); }
+.cart-item-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+}
+.cart-qty {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--accent-border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.cart-qty-btn {
+  width: 34px;
+  height: 32px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.cart-qty-btn:hover:not(:disabled) { background: var(--accent-soft); color: var(--white); }
+.cart-qty-btn:disabled { opacity: 0.35; cursor: default; }
+.cart-qty-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.cart-qty-value { min-width: 28px; text-align: center; font-weight: 600; }
+.cart-item-total { margin: 0; font-weight: 600; color: var(--white); white-space: nowrap; }
+.cart-remove {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.cart-remove:hover { color: var(--accent); }
+
+.cart-drawer-foot {
+  padding: 1rem 1.25rem 1.25rem;
+  border-top: 1px solid var(--border);
+  background: var(--bg-card);
+}
+.cart-subtotal {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 1.05rem;
+  margin-bottom: 0.6rem;
+}
+.cart-subtotal-value { color: var(--white); font-size: 1.2rem; }
+.cart-note { margin: 0 0 0.5rem; font-size: 0.88rem; color: var(--text-muted); }
+.cart-note[hidden] { display: none; }
+.cart-code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--white); font-weight: 700; }
+.cart-error {
+  margin: 0.5rem 0;
+  padding: 0.6rem 0.8rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(240, 120, 120, 0.5);
+  background: rgba(240, 120, 120, 0.1);
+  color: #ffd6d6;
+  font-size: 0.92rem;
+}
+.cart-error[hidden] { display: none; }
+.cart-checkout { width: 100%; margin-top: 0.5rem; }
+.cart-checkout:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* Add to Cart buttons on product and payment cards */
+.cart-add { white-space: nowrap; }
+button.cart-add { font-family: var(--font-body); }
+.shop-item .cart-add {
+  margin-top: 0.6rem;
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.88rem;
+}
+.pay-card .pay-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: auto;
+}
+.pay-card .pay-actions .btn { margin-top: 0; align-self: auto; }
