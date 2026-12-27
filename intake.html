@@ -238,7 +238,7 @@
               <label for="dog-photo">Photo of your dog <span class="text-dim">(optional)</span></label>
               <input id="dog-photo" name="Photo of your dog" type="file" accept="image/*">
               <p class="field-help">JPG or PNG, under 5 MB. A clear photo of the dog's face or full body is ideal.</p>
-              <p class="field-help privacy-note">Your details and dog photos are kept private and used only to prepare for your training. We never share or post them without your permission.</p>
+              <p class="field-help privacy-note">Your details and dog photos are kept private. We use them to prepare for your training, and we only share or post photos or videos of your dog, or share your dog's graduation certificate, if you say Yes to the photo, video and certificate permission question near the end of this form.</p>
             </div>
             <div class="form-row">
               <label for="dog-photo-2">Additional photo <span class="text-dim">(optional)</span></label>
@@ -453,6 +453,18 @@
           </fieldset>
 
           <fieldset class="hv-fieldset">
+            <legend>Photo, video and certificate permission</legend>
+            <div class="form-row" role="radiogroup" aria-labelledby="media-permission-label" aria-describedby="media-permission-help" aria-required="true">
+              <span class="group-label" id="media-permission-label">May we use photos and videos of your dog and share your dog's graduation certificate?<span aria-hidden="true">&nbsp;*</span></span>
+              <p class="field-help" id="media-permission-help">Acadia Canine Academy may use photos and videos of your dog, including photos you send on this form and photos or videos taken during training, and may share your dog's graduation certificate, on our website, social media, or in educational or promotional materials. We never share your personal contact details. Choosing No has no effect on your training.</p>
+              <div class="choice-row">
+                <label><input type="radio" id="media-permission-yes" name="Photo and video permission" value="Yes" required> Yes, you may use photos and videos of my dog and share my dog's graduation certificate</label>
+                <label><input type="radio" id="media-permission-no" name="Photo and video permission" value="No" required> No, please keep photos and videos of my dog and my dog's graduation certificate private</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="hv-fieldset">
             <legend>How you found us</legend>
             <div class="form-row">
               <label for="hear-about">How did you hear about us? <span class="text-dim">(optional)</span></label>
@@ -545,7 +557,7 @@
     </div>
   </footer>
   <script src="js/main.js?v=20261221b" defer></script>
-  <script src="js/intake.js?v=20261221b" defer></script>
+  <script src="js/intake.js?v=20261227a" defer></script>
   <script src="js/cart.js?v=20261225a" defer></script>
 </body>
 </html>

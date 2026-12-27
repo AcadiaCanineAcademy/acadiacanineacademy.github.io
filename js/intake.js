@@ -144,6 +144,10 @@
     if (total > MAX_PHOTO) {
       fail(photo2.closest(".form-row"), "photo-total", "Please keep the photos together under 5 MB.", photo2);
     }
+    var media = form.querySelectorAll('input[name="Photo and video permission"]');
+    if (media.length && !picked("Photo and video permission").length) {
+      fail(media[0].closest(".form-row"), "photo-video-permission", "Please choose Yes or No for photo, video and certificate permission.", media[0]);
+    }
     if (count) {
       var st = form.querySelector("#form-status");
       if (st) {
