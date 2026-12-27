@@ -128,7 +128,7 @@
       }
     });
     var phone = form.querySelector("#phone");
-    if (phone && phone.required && phone.value.replace(/\D/g, "").length < 7) {
+    if (phone && phone.required && phone.value.replace(/\D/g, "").length < 7 && !(phone.closest(".form-row") && phone.closest(".form-row").classList.contains("has-error"))) {
       fail(phone.closest(".form-row"), "phone", phone.getAttribute("data-req") || "Please add a phone number so we can reach you.", phone);
     }
     ["#dog-photo", "#dog-photo-2"].forEach(function (sel) {
@@ -154,7 +154,19 @@
         st.textContent = count === 1 ? "One thing still needs your attention. It is highlighted below." : count + " things still need your attention. They are highlighted below.";
         setHidden(st, false);
       }
-      if (first && first.focus) { first.focus(); }
+      // Focus the first missing field in page order (the permission radios are checked after the other fields).
+      var badRows = form.querySelectorAll(".form-row.has-error");
+      if (badRows.length) {
+        var top = badRows[0].querySelector("[aria-invalid='true']");
+        if (top) { first = top; }
+      }
+      if (first && first.focus) {
+        try { first.focus({ preventScroll: true }); } catch (err) { first.focus(); }
+        var target = first.closest(".form-row") || first;
+        if (target.scrollIntoView) {
+          target.scrollIntoView({ block: "center", behavior: "smooth" });
+        }
+      }
       return false;
     }
     return true;
